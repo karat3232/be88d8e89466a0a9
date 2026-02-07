@@ -1,0 +1,499 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:02.13,0:00:04.88,Default,,0,0,0,,[MIKI] Our first term of high\Nschool has come to an end.
+Dialogue: 1,0:00:04.88,0:00:08.26,Default,,0,0,0,,And summer break\Nis in full swing.
+Dialogue: 1,0:00:08.26,0:00:10.97,Default,,0,0,0,,[AYA]\NI feel like I'm melting.
+Dialogue: 1,0:00:10.97,0:00:13.06,Default,,0,0,0,,Ugh, I heard summers\Nin Kyoto were hot,
+Dialogue: 1,0:00:13.06,0:00:15.35,Default,,0,0,0,,but this has to be\Nsome kind of record!
+Dialogue: 1,0:00:15.35,0:00:17.23,Default,,0,0,0,,[MIDORI] Hate to be\Nthe bearer of bad news
+Dialogue: 1,0:00:17.23,0:00:19.60,Default,,0,0,0,,but it gets way hotter\Nthan this, Aya.
+Dialogue: 1,0:00:19.60,0:00:22.27,Default,,0,0,0,,[AYA]\NNo! Say it ain't so!
+Dialogue: 1,0:00:22.27,0:00:24.78,Default,,0,0,0,,I know! If we want\Nto beat the heat
+Dialogue: 1,0:00:24.78,0:00:26.28,Default,,0,0,0,,we've gotta leave the street.
+Dialogue: 1,0:00:26.28,0:00:28.53,Default,,0,0,0,,We should go to\Nthe beach instead!
+Dialogue: 1,0:00:28.53,0:00:31.66,Default,,0,0,0,,Good plan, but the closest\Nocean is miles away.
+Dialogue: 1,0:00:31.66,0:00:33.12,Default,,0,0,0,,What? For real?
+Dialogue: 1,0:00:33.12,0:00:35.79,Default,,0,0,0,,Yeah. A one-day trip\Nmight be tough.
+Dialogue: 1,0:00:35.79,0:00:38.75,Default,,0,0,0,,Then let's make it more than\None day and stay overnight!
+Dialogue: 1,0:00:38.75,0:00:41.21,Default,,0,0,0,,Wishful thinking.\NI hope you realize
+Dialogue: 1,0:00:41.21,0:00:43.67,Default,,0,0,0,,vacations like that\Naren't exactly bargains.
+Dialogue: 1,0:00:43.67,0:00:44.80,Default,,0,0,0,,Who's paying?
+Dialogue: 1,0:00:44.80,0:00:47.47,Default,,0,0,0,,[AYA]\NUm. That's a good question.
+Dialogue: 1,0:00:47.47,0:00:50.22,Default,,0,0,0,,But I can't just not go to\Nthe beach during summer break!
+Dialogue: 1,0:00:50.22,0:00:52.51,Default,,0,0,0,,Talk about depressing!
+Dialogue: 1,0:00:56.35,0:00:58.23,Default,,0,0,0,,[MIKI]\NI have an idea.
+Dialogue: 1,0:00:58.23,0:00:59.44,Default,,0,0,0,,[BOTH]\NHuh?
+Dialogue: 1,0:01:02.10,0:01:03.77,Default,,0,0,0,,[MIKI]\NOkay, I'm heading out!
+Dialogue: 1,0:01:03.77,0:01:05.40,Default,,0,0,0,,Make good choices!
+Dialogue: 1,0:01:05.40,0:01:07.57,Default,,0,0,0,,All right!
+Dialogue: 1,0:01:07.57,0:01:09.03,Default,,0,0,0,,[MIKI]\NAnd just like that,
+Dialogue: 1,0:01:09.03,0:01:12.82,Default,,0,0,0,,Aya, Midori, and I were off on\Nour first big vacation together.
+Dialogue: 1,0:01:12.82,0:01:15.33,Default,,0,0,0,,Our destination was\Nthe city of Kanazawa.
+Dialogue: 1,0:01:15.33,0:01:17.58,Default,,0,0,0,,Not only does my aunt\NMiyabi live out there,
+Dialogue: 1,0:01:17.58,0:01:19.83,Default,,0,0,0,,she runs her own inn!
+Dialogue: 1,0:01:23.21,0:01:24.92,Default,,0,0,0,,I never thought I'd see the day
+Dialogue: 1,0:01:24.92,0:01:27.88,Default,,0,0,0,,when Miki went on\Na trip like this.
+Dialogue: 1,0:01:27.88,0:01:30.13,Default,,0,0,0,,Will she be all right?
+Dialogue: 1,0:01:33.76,0:01:35.43,Default,,0,0,0,,[TOMOE]\NPlease, Miyabi.
+Dialogue: 1,0:01:35.43,0:01:38.02,Default,,0,0,0,,Take good care of Miki\Nand her friends.
+Dialogue: 1,0:03:15.03,0:03:17.45,Default,,0,0,0,,Now this kind of weather I like!
+Dialogue: 1,0:03:17.45,0:03:20.03,Default,,0,0,0,,It's hard to believe the three\Nof us are actually here.
+Dialogue: 1,0:03:20.03,0:03:21.95,Default,,0,0,0,,I've never been\Nto Kanazawa before!
+Dialogue: 1,0:03:21.95,0:03:23.41,Default,,0,0,0,,Same goes for me.
+Dialogue: 1,0:03:23.41,0:03:25.08,Default,,0,0,0,,We really lucked out!
+Dialogue: 1,0:03:25.08,0:03:27.71,Default,,0,0,0,,None of this would've been\Npossible without Miki's aunt!
+Dialogue: 1,0:03:27.71,0:03:28.88,Default,,0,0,0,,[MIDORI]\NMm-hm!
+Dialogue: 1,0:03:28.88,0:03:30.54,Default,,0,0,0,,Speaking of my aunt,
+Dialogue: 1,0:03:30.54,0:03:32.34,Default,,0,0,0,,the inn she owns is\Nclose to the beach,
+Dialogue: 1,0:03:32.34,0:03:34.72,Default,,0,0,0,,and she said we'll have\Na room all to ourselves.
+Dialogue: 1,0:03:34.72,0:03:36.72,Default,,0,0,0,,[AYA]\NYou're the absolute best!
+Dialogue: 1,0:03:36.72,0:03:40.05,Default,,0,0,0,,Have I told you lately\Nhow much I love you?
+Dialogue: 1,0:03:40.05,0:03:43.14,Default,,0,0,0,,Is our destination\Nwithin walking distance?
+Dialogue: 1,0:03:43.14,0:03:45.31,Default,,0,0,0,,It's about a 30-minute\Ntrain ride from here.
+Dialogue: 1,0:03:45.31,0:03:47.35,Default,,0,0,0,,Then let's squeeze\Nsome sightseeing in
+Dialogue: 1,0:03:47.35,0:03:49.10,Default,,0,0,0,,before we take the train, 'kay?
+Dialogue: 1,0:03:49.10,0:03:50.73,Default,,0,0,0,,But... What about the beach?
+Dialogue: 1,0:03:50.73,0:03:53.36,Default,,0,0,0,,It's great! But the city\Nhas other great things!
+Dialogue: 1,0:03:53.36,0:03:55.03,Default,,0,0,0,,We'll go to the beach tomorrow!
+Dialogue: 1,0:03:55.03,0:03:58.32,Default,,0,0,0,,[AYA] Mm-hm! So much to see,\Nyet so little time!
+Dialogue: 1,0:03:58.32,0:04:00.03,Default,,0,0,0,,I do love a good adventure!
+Dialogue: 1,0:04:00.03,0:04:03.04,Default,,0,0,0,,Fair enough. If that's\Nwhat you two really want.
+Dialogue: 1,0:04:03.04,0:04:07.79,Default,,0,0,0,,Yay! Our Kanazawa\Nexploration starts now! Heh!
+Dialogue: 1,0:04:07.79,0:04:09.38,Default,,0,0,0,,[MIKI, MIDORI]\NYeah!
+Dialogue: 1,0:04:23.26,0:04:26.85,Default,,0,0,0,,[AYA] Wow, what a jam-packed\Nday! We saw so much!
+Dialogue: 1,0:04:26.85,0:04:28.60,Default,,0,0,0,,Shall we head to the inn now?
+Dialogue: 1,0:04:28.60,0:04:29.56,Default,,0,0,0,,Good idea.
+Dialogue: 1,0:04:29.56,0:04:31.36,Default,,0,0,0,,It's just about the\Ntime I told my aunt
+Dialogue: 1,0:04:31.36,0:04:32.86,Default,,0,0,0,,we would be arriving.
+Dialogue: 1,0:04:32.86,0:04:35.73,Default,,0,0,0,,[laughs] Wonder what's on\Nthe dinner menu tonight!
+Dialogue: 1,0:04:35.73,0:04:38.61,Default,,0,0,0,,She says as she stuffs\Nher face full of ice cream.
+Dialogue: 1,0:04:38.61,0:04:43.28,Default,,0,0,0,,It's fine. 'Cause this is an\Nappetizer, not the main course!
+Dialogue: 1,0:04:43.28,0:04:46.00,Default,,0,0,0,,[MIYABI]\NWhy hello, girls! Welcome!
+Dialogue: 1,0:04:46.00,0:04:48.58,Default,,0,0,0,,I trust your journey here\Nwasn't too difficult.
+Dialogue: 1,0:04:48.58,0:04:50.54,Default,,0,0,0,,[MIKI]\NNot at all. It was nice!
+Dialogue: 1,0:04:50.54,0:04:52.25,Default,,0,0,0,,What a relief!
+Dialogue: 1,0:04:52.25,0:04:55.09,Default,,0,0,0,,I'll have to let your mother\Nknow you made it safe and sound.
+Dialogue: 1,0:04:55.09,0:04:56.67,Default,,0,0,0,,She was worried about you.
+Dialogue: 1,0:04:56.67,0:04:58.38,Default,,0,0,0,,Oh. She was?
+Dialogue: 1,0:04:58.38,0:05:00.59,Default,,0,0,0,,[MIYABI] And these two\Nmust be your new friends!
+Dialogue: 1,0:05:00.59,0:05:02.05,Default,,0,0,0,,I'm Midori Ono.
+Dialogue: 1,0:05:02.05,0:05:04.85,Default,,0,0,0,,Thank you for your\Nhospitality and generosity!
+Dialogue: 1,0:05:04.85,0:05:07.73,Default,,0,0,0,,I'm Aya Takayashiki,\Nhow d'you do?
+Dialogue: 1,0:05:07.73,0:05:11.23,Default,,0,0,0,,Such polite young ladies.\NDon't be shy, come on in,
+Dialogue: 1,0:05:11.23,0:05:14.06,Default,,0,0,0,,and I hope you came hungry,\Nbecause dinner is ready!
+Dialogue: 1,0:05:17.23,0:05:21.95,Default,,0,0,0,,[gasps] Everything looks\Npositively delicious!
+Dialogue: 1,0:05:21.95,0:05:23.66,Default,,0,0,0,,[MIYABI]\NEat to your heart's content!
+Dialogue: 1,0:05:23.66,0:05:26.45,Default,,0,0,0,,This doesn't feel right. You\Nshould feed this kind of meal
+Dialogue: 1,0:05:26.45,0:05:28.00,Default,,0,0,0,,to guests who pay to be here.
+Dialogue: 1,0:05:28.00,0:05:29.41,Default,,0,0,0,,[MIYABI]\NWhat kind of hostess would I be
+Dialogue: 1,0:05:29.41,0:05:31.67,Default,,0,0,0,,if I simply allowed\Nyou girls to starve?
+Dialogue: 1,0:05:31.67,0:05:33.54,Default,,0,0,0,,You're Miki's friends,\Nafter all!
+Dialogue: 1,0:05:33.54,0:05:35.67,Default,,0,0,0,,It's nothing to fret over.
+Dialogue: 1,0:05:35.67,0:05:37.71,Default,,0,0,0,,We really appreciate it!
+Dialogue: 1,0:05:37.71,0:05:39.21,Default,,0,0,0,,[MIYABI]\NAnytime, sweetheart.
+Dialogue: 1,0:05:39.21,0:05:41.68,Default,,0,0,0,,Well, you can\Ncolor me convinced!
+Dialogue: 1,0:05:41.68,0:05:44.43,Default,,0,0,0,,[GIRLS]\NThank you so much!
+Dialogue: 1,0:05:48.89,0:05:50.35,Default,,0,0,0,,Yummy!
+Dialogue: 1,0:05:50.35,0:05:53.81,Default,,0,0,0,,[MIDORI] This just might be\Nthe best sashimi I've ever had!
+Dialogue: 1,0:05:53.81,0:05:57.07,Default,,0,0,0,,It's so fresh I could\Npractically taste the sea!
+Dialogue: 1,0:05:57.07,0:05:59.90,Default,,0,0,0,,Uh? You seem happy.
+Dialogue: 1,0:05:59.90,0:06:01.90,Default,,0,0,0,,What's making you\Nsmile like that?
+Dialogue: 1,0:06:01.90,0:06:04.07,Default,,0,0,0,,It's just... you used\Nto be the kind of girl
+Dialogue: 1,0:06:04.07,0:06:05.66,Default,,0,0,0,,who would hardly talk to people.
+Dialogue: 1,0:06:05.66,0:06:07.91,Default,,0,0,0,,Yet you've made such\Ndelightful friends.
+Dialogue: 1,0:06:07.91,0:06:09.83,Default,,0,0,0,,I'm happy for you!
+Dialogue: 1,0:06:09.83,0:06:11.41,Default,,0,0,0,,My niece can be stubborn.
+Dialogue: 1,0:06:11.41,0:06:13.62,Default,,0,0,0,,So please continue to\Nshow her your kindness.
+Dialogue: 1,0:06:13.62,0:06:15.38,Default,,0,0,0,,Hey! Aunt Miyabi!
+Dialogue: 1,0:06:15.38,0:06:17.25,Default,,0,0,0,,Oh, no worries in\Nthat department.
+Dialogue: 1,0:06:17.25,0:06:18.38,Default,,0,0,0,,We're besties!
+Dialogue: 1,0:06:18.38,0:06:19.80,Default,,0,0,0,,Yeah.
+Dialogue: 1,0:06:23.38,0:06:25.89,Default,,0,0,0,,There's a warm bath waiting for\Nyou girls when you're ready.
+Dialogue: 1,0:06:25.89,0:06:27.22,Default,,0,0,0,,But please take your time.
+Dialogue: 1,0:06:27.22,0:06:28.72,Default,,0,0,0,,[GIRLS]\NOkay!
+Dialogue: 1,0:06:28.72,0:06:31.14,Default,,0,0,0,,Thank you very much.
+Dialogue: 1,0:06:32.48,0:06:34.85,Default,,0,0,0,,[AYA sighs]\NThat was delicious!
+Dialogue: 1,0:06:34.85,0:06:36.86,Default,,0,0,0,,I'm liking this city\Nmore and more!
+Dialogue: 1,0:06:36.86,0:06:39.53,Default,,0,0,0,,It has great food and\Nstylish architecture.
+Dialogue: 1,0:06:39.53,0:06:41.44,Default,,0,0,0,,It's really the bee's knees!
+Dialogue: 1,0:06:41.44,0:06:45.11,Default,,0,0,0,,"The bee's knees"?\NYou sound like a grandma!
+Dialogue: 1,0:06:45.11,0:06:47.49,Default,,0,0,0,,[MIDORI] Does a grandma have\Nthe strength to do this?
+Dialogue: 1,0:06:47.49,0:06:49.16,Default,,0,0,0,,Well? Does she?
+Dialogue: 1,0:06:49.16,0:06:51.20,Default,,0,0,0,,[groaning]
+Dialogue: 1,0:06:51.20,0:06:52.29,Default,,0,0,0,,[clattering]
+Dialogue: 1,0:06:52.29,0:06:53.66,Default,,0,0,0,,[ALL gasp]
+Dialogue: 1,0:06:54.71,0:06:56.42,Default,,0,0,0,,[AYA]\NWhoopsie!
+Dialogue: 1,0:06:58.75,0:07:01.80,Default,,0,0,0,,What's this? The back side\Nof these pieces are blank.
+Dialogue: 1,0:07:01.80,0:07:02.80,Default,,0,0,0,,I wonder why.
+Dialogue: 1,0:07:02.80,0:07:03.63,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:07:03.63,0:07:04.72,Default,,0,0,0,,Huh?
+Dialogue: 1,0:07:04.72,0:07:06.26,Default,,0,0,0,,[AYA]\NSee? Check it out!
+Dialogue: 1,0:07:06.26,0:07:08.47,Default,,0,0,0,,[MIKI]\NYou're right. How peculiar.
+Dialogue: 1,0:07:08.47,0:07:09.43,Default,,0,0,0,,Right?
+Dialogue: 1,0:07:09.43,0:07:12.60,Default,,0,0,0,,Shogi pieces are supposed to\Nhave markings on the back, too!
+Dialogue: 1,0:07:12.60,0:07:14.73,Default,,0,0,0,,Take the dragon behind\Nthe rook, for instance,
+Dialogue: 1,0:07:14.73,0:07:16.81,Default,,0,0,0,,or the gold behind the silver.
+Dialogue: 1,0:07:16.81,0:07:18.73,Default,,0,0,0,,[MIDORI] That's because\Nthese aren't for Shogi.
+Dialogue: 1,0:07:18.73,0:07:19.73,Default,,0,0,0,,[AYA, MIKI]\NUh?
+Dialogue: 1,0:07:19.73,0:07:22.53,Default,,0,0,0,,I think they're GOITA pieces.
+Dialogue: 1,0:07:22.53,0:07:23.36,Default,,0,0,0,,[MIKI]\NGOITA?
+Dialogue: 1,0:07:23.36,0:07:25.11,Default,,0,0,0,,Wanna elaborate on that?
+Dialogue: 1,0:07:25.11,0:07:27.74,Default,,0,0,0,,It's an old game from a\Nport town named Ushitsu.
+Dialogue: 1,0:07:27.74,0:07:30.20,Default,,0,0,0,,You know, the one on\Nthe Noto peninsula.
+Dialogue: 1,0:07:30.20,0:07:33.45,Default,,0,0,0,,My, oh, my! So you've\Nheard of GOITA, eh?
+Dialogue: 1,0:07:33.45,0:07:36.92,Default,,0,0,0,,I'm impressed that you know that\Ngame, despite not being a local.
+Dialogue: 1,0:07:36.92,0:07:40.38,Default,,0,0,0,,Midori knows more about board\Ngames than anyone I've ever met.
+Dialogue: 1,0:07:40.38,0:07:42.59,Default,,0,0,0,,She works in a store\Nthat markets them.
+Dialogue: 1,0:07:42.59,0:07:44.55,Default,,0,0,0,,[MIYABI]\NOh! Is that so?
+Dialogue: 1,0:07:44.55,0:07:45.72,Default,,0,0,0,,That's correct.
+Dialogue: 1,0:07:45.72,0:07:48.76,Default,,0,0,0,,GOITA's unique rules caught the\Nattention of game specialists.
+Dialogue: 1,0:07:48.76,0:07:50.35,Default,,0,0,0,,They made it into a card game.
+Dialogue: 1,0:07:50.35,0:07:52.93,Default,,0,0,0,,We now sell it at the\Nstore Miki mentioned.
+Dialogue: 1,0:07:52.93,0:07:54.18,Default,,0,0,0,,Though, I'm ashamed to admit
+Dialogue: 1,0:07:54.18,0:07:56.31,Default,,0,0,0,,I haven't played it\Nfor myself yet.
+Dialogue: 1,0:07:56.31,0:08:00.15,Default,,0,0,0,,But still, a proper set made\Nof bamboo intrigues me.
+Dialogue: 1,0:08:00.15,0:08:02.27,Default,,0,0,0,,Would you mind if I\Nstudied it for a while?
+Dialogue: 1,0:08:02.27,0:08:03.90,Default,,0,0,0,,No. Not at all.
+Dialogue: 1,0:08:03.90,0:08:07.40,Default,,0,0,0,,If you're studying a game,\Nwe should probably play!
+Dialogue: 1,0:08:07.40,0:08:10.66,Default,,0,0,0,,I would, but this game requires\Nus to have four players.
+Dialogue: 1,0:08:10.66,0:08:12.41,Default,,0,0,0,,Oh. It does?
+Dialogue: 1,0:08:12.41,0:08:16.37,Default,,0,0,0,,One. Two. Three. Four.
+Dialogue: 1,0:08:16.37,0:08:17.33,Default,,0,0,0,,Who, me?
+Dialogue: 1,0:08:17.33,0:08:20.42,Default,,0,0,0,,Wait! Don't drag Miki's\Naunt into this!
+Dialogue: 1,0:08:20.42,0:08:21.59,Default,,0,0,0,,My bad.
+Dialogue: 1,0:08:21.59,0:08:24.96,Default,,0,0,0,,[laughs] I don't mind.\NI have time to play with you.
+Dialogue: 1,0:08:24.96,0:08:26.34,Default,,0,0,0,,--[AYA] Huh?!\N--Huh? Are you certain?
+Dialogue: 1,0:08:26.34,0:08:28.51,Default,,0,0,0,,Aw, yeah!
+Dialogue: 1,0:08:30.26,0:08:31.85,Default,,0,0,0,,I, um...
+Dialogue: 1,0:08:31.85,0:08:34.31,Default,,0,0,0,,I match your bishop\Nand play a gold.
+Dialogue: 1,0:08:34.31,0:08:36.27,Default,,0,0,0,,I can't play a thing.
+Dialogue: 1,0:08:36.27,0:08:38.39,Default,,0,0,0,,There! I win!
+Dialogue: 1,0:08:38.39,0:08:40.02,Default,,0,0,0,,Almost unopposed!
+Dialogue: 1,0:08:40.02,0:08:40.98,Default,,0,0,0,,[MIYABI laughs]
+Dialogue: 1,0:08:40.98,0:08:45.48,Default,,0,0,0,,Ah! Another loss!\NThis game is hard.
+Dialogue: 1,0:08:45.48,0:08:47.61,Default,,0,0,0,,[MIDORI] I thought it\Nwas really engaging!
+Dialogue: 1,0:08:47.61,0:08:49.15,Default,,0,0,0,,I just wish I would've\Nbuckled down
+Dialogue: 1,0:08:49.15,0:08:50.32,Default,,0,0,0,,and played it sooner than this.
+Dialogue: 1,0:08:50.32,0:08:53.62,Default,,0,0,0,,I agree. Who knew such\Nan entertaining secret
+Dialogue: 1,0:08:53.62,0:08:55.41,Default,,0,0,0,,was hidden away in\Na place like this?
+Dialogue: 1,0:08:55.41,0:08:57.70,Default,,0,0,0,,[MIYABI] You say that like\Nyou've never played before.
+Dialogue: 1,0:08:57.70,0:08:58.37,Default,,0,0,0,,Uh?
+Dialogue: 1,0:08:58.37,0:09:00.25,Default,,0,0,0,,Miki. You know you played GOITA
+Dialogue: 1,0:09:00.25,0:09:02.75,Default,,0,0,0,,when you were younger\Nand came to visit.
+Dialogue: 1,0:09:02.75,0:09:05.09,Default,,0,0,0,,I did?
+Dialogue: 1,0:09:05.09,0:09:08.97,Default,,0,0,0,,[MIKI] Actually, I get the\Nfeeling that she's right.
+Dialogue: 1,0:09:08.97,0:09:11.64,Default,,0,0,0,,But I can't quite\Nplace the memory.
+Dialogue: 1,0:09:11.64,0:09:14.10,Default,,0,0,0,,[laughs] Don't worry about it.
+Dialogue: 1,0:09:14.10,0:09:15.39,Default,,0,0,0,,Uh.
+Dialogue: 1,0:09:17.77,0:09:20.81,Default,,0,0,0,,[AYA]\NMm! Just what I needed!
+Dialogue: 1,0:09:20.81,0:09:23.11,Default,,0,0,0,,That GOITA game was pretty fun!
+Dialogue: 1,0:09:23.11,0:09:23.98,Default,,0,0,0,,I know.
+Dialogue: 1,0:09:23.98,0:09:26.94,Default,,0,0,0,,So why is such a fun game\Nexclusive to the Noto region?
+Dialogue: 1,0:09:26.94,0:09:30.11,Default,,0,0,0,,Similar games were made.\NThey just have different names.
+Dialogue: 1,0:09:30.11,0:09:30.90,Default,,0,0,0,,[AYA]\NReally?
+Dialogue: 1,0:09:30.90,0:09:32.20,Default,,0,0,0,,Could you explain?
+Dialogue: 1,0:09:32.20,0:09:34.83,Default,,0,0,0,,[MIDORI] There's Maru-Shogi\Nand Imo-Shogi for example,
+Dialogue: 1,0:09:34.83,0:09:36.62,Default,,0,0,0,,which are essentially\Nthe same as GOITA,
+Dialogue: 1,0:09:36.62,0:09:39.33,Default,,0,0,0,,but they of course make\Nuse Shogi pieces.
+Dialogue: 1,0:09:39.33,0:09:41.46,Default,,0,0,0,,Iro-Kammuri is\Nalso very similar,
+Dialogue: 1,0:09:41.46,0:09:43.92,Default,,0,0,0,,except it utilizes\NHyakunin Isshu cards
+Dialogue: 1,0:09:43.92,0:09:46.04,Default,,0,0,0,,and plays to a\Ndifferent hand size.
+Dialogue: 1,0:09:46.04,0:09:48.13,Default,,0,0,0,,Also, another parallel,
+Dialogue: 1,0:09:48.13,0:09:51.26,Default,,0,0,0,,was that these games were often\Nused as a means to gamble.
+Dialogue: 1,0:09:51.26,0:09:54.34,Default,,0,0,0,,And in the Edo era,\Ngambling was banned by law.
+Dialogue: 1,0:09:54.34,0:09:57.35,Default,,0,0,0,,As a result the games became\Nless and less popular.
+Dialogue: 1,0:09:57.35,0:10:01.10,Default,,0,0,0,,Huh! Pullin' out the\Nsmarts card! As always.
+Dialogue: 1,0:10:01.10,0:10:03.02,Default,,0,0,0,,That explains why GOITA\Ndidn't spread
+Dialogue: 1,0:10:03.02,0:10:06.19,Default,,0,0,0,,much farther than one small\Npart of the Noto peninsula.
+Dialogue: 1,0:10:06.19,0:10:08.28,Default,,0,0,0,,[AYA] I definitely wanna\Ngive it another go!
+Dialogue: 1,0:10:08.28,0:10:09.11,Default,,0,0,0,,[MIKI]\NMe, too!
+Dialogue: 1,0:10:09.11,0:10:10.36,Default,,0,0,0,,[MIDORI]\NAgreed!
+Dialogue: 1,0:10:11.45,0:10:14.36,Default,,0,0,0,,[MIDORI] Okay, I'm turning off\Nthe light.
+Dialogue: 1,0:10:14.36,0:10:16.87,Default,,0,0,0,,[sighs] We're finally\Ngoing to the beach!
+Dialogue: 1,0:10:16.87,0:10:19.33,Default,,0,0,0,,You're really excited\Nabout this beach trip.
+Dialogue: 1,0:10:19.33,0:10:22.83,Default,,0,0,0,,Yes. I'm filled to the\Nbrim with excitement...
+Dialogue: 1,0:10:22.83,0:10:27.63,Default,,0,0,0,,So much so... I might...\Nnot sleep...
+Dialogue: 1,0:10:30.30,0:10:32.80,Default,,0,0,0,,Hey, Aya.
+Dialogue: 1,0:10:32.80,0:10:35.76,Default,,0,0,0,,No way! She fell asleep!
+Dialogue: 1,0:10:35.76,0:10:39.14,Default,,0,0,0,,[MIDORI] She looks so blissfully\Nunaware of the world.
+Dialogue: 1,0:10:39.14,0:10:41.02,Default,,0,0,0,,But I know one way\Nto change that!
+Dialogue: 1,0:10:41.02,0:10:42.60,Default,,0,0,0,,[sighs]
+Dialogue: 1,0:10:42.60,0:10:46.06,Default,,0,0,0,,Hey. Come on now, Midori!
+Dialogue: 1,0:10:46.06,0:10:49.32,Default,,0,0,0,,Let's let her sleep. She's\Nearned it, don't you think?
+Dialogue: 1,0:10:49.32,0:10:51.44,Default,,0,0,0,,True. We should get\Nto bed as well.
+Dialogue: 1,0:10:51.44,0:10:53.07,Default,,0,0,0,,Good call.
+Dialogue: 1,0:10:56.16,0:10:57.62,Default,,0,0,0,,[MIDORI]\NMiki. Thank you.
+Dialogue: 1,0:10:57.62,0:10:58.70,Default,,0,0,0,,Huh?
+Dialogue: 1,0:10:58.70,0:10:59.58,Default,,0,0,0,,Really.
+Dialogue: 1,0:10:59.58,0:11:03.16,Default,,0,0,0,,I could only ever dream of going\Non a fancy trip like this one.
+Dialogue: 1,0:11:03.16,0:11:05.08,Default,,0,0,0,,But here I am, thanks to you.
+Dialogue: 1,0:11:05.08,0:11:11.30,Default,,0,0,0,,That's backwards. I should\Nbe the one thanking you.
+Dialogue: 1,0:11:11.30,0:11:13.30,Default,,0,0,0,,If I were never\Nintroduced to you,
+Dialogue: 1,0:11:13.30,0:11:16.01,Default,,0,0,0,,then I wouldn't have been\Nintroduced to games either.
+Dialogue: 1,0:11:16.01,0:11:18.68,Default,,0,0,0,,I would've lived my life without\Never knowing how much fun
+Dialogue: 1,0:11:18.68,0:11:20.35,Default,,0,0,0,,I was missing.
+Dialogue: 1,0:11:20.35,0:11:23.27,Default,,0,0,0,,I mean it. Thank you.
+Dialogue: 1,0:11:23.27,0:11:25.98,Default,,0,0,0,,[MIDORI gasps]\NMiki.
+Dialogue: 1,0:11:25.98,0:11:27.60,Default,,0,0,0,,Let's play a lot.
+Dialogue: 1,0:11:27.60,0:11:30.07,Default,,0,0,0,,All of the games. Together.
+Dialogue: 1,0:11:30.07,0:11:31.90,Default,,0,0,0,,Deal?
+Dialogue: 1,0:11:31.90,0:11:34.90,Default,,0,0,0,,Sweet dreams.
+Dialogue: 1,0:11:35.20,0:11:39.28,Default,,0,0,0,,[MIDORI] Oh, great. How am I\Nsupposed to sleep after that?
+Dialogue: 1,0:11:45.37,0:11:48.88,Default,,0,0,0,,[AYA]\NMove it or lose it, ladies!
+Dialogue: 1,0:11:48.88,0:11:52.05,Default,,0,0,0,,You slowpokes better\Nhustle! It's beach time!
+Dialogue: 1,0:11:52.05,0:11:53.88,Default,,0,0,0,,I'm gonna need you\Nto tone it down.
+Dialogue: 1,0:11:53.88,0:11:55.88,Default,,0,0,0,,Did you even put on\Nsome sunscreen?
+Dialogue: 1,0:11:55.88,0:11:57.51,Default,,0,0,0,,I can do that stuff later!
+Dialogue: 1,0:11:57.51,0:11:59.26,Default,,0,0,0,,Later as in when you're burned?
+Dialogue: 1,0:11:59.26,0:12:02.89,Default,,0,0,0,,Relax. You're acting like the\Nocean might disappear on us.
+Dialogue: 1,0:12:02.89,0:12:06.02,Default,,0,0,0,,I'm sorry, girls,\Nbut I'm too hyped to stop!
+Dialogue: 1,0:12:06.02,0:12:07.98,Default,,0,0,0,,So let's get going!
+Dialogue: 1,0:12:07.98,0:12:09.35,Default,,0,0,0,,[thunder cracks]
+Dialogue: 1,0:12:09.35,0:12:10.81,Default,,0,0,0,,[AYA]\NHuh?!
+Dialogue: 1,0:12:15.28,0:12:17.99,Default,,0,0,0,,[AYA] How is this\Nscientifically possible?
+Dialogue: 1,0:12:17.99,0:12:21.28,Default,,0,0,0,,The sun was just out!\NIt's not fair!
+Dialogue: 1,0:12:21.28,0:12:24.83,Default,,0,0,0,,It's not like we can change the\Nweather. Just accept it already.
+Dialogue: 1,0:12:24.83,0:12:25.75,Default,,0,0,0,,[AYA]\NNo!
+Dialogue: 1,0:12:25.75,0:12:27.29,Default,,0,0,0,,[TAKASHI]\NNo!
+Dialogue: 1,0:12:27.29,0:12:29.83,Default,,0,0,0,,[cries] But the beach!
+Dialogue: 1,0:12:29.83,0:12:32.88,Default,,0,0,0,,What'd you want me to do?\NMagically clear up the rain?
+Dialogue: 1,0:12:32.88,0:12:36.67,Default,,0,0,0,,[TAKASHI] Yes! Whatever it\Ntakes! You said we were going!
+Dialogue: 1,0:12:36.67,0:12:38.68,Default,,0,0,0,,You said we were going!
+Dialogue: 1,0:12:38.68,0:12:40.43,Default,,0,0,0,,Oh geez, Aya.
+Dialogue: 1,0:12:40.43,0:12:42.51,Default,,0,0,0,,What do you think we should do?
+Dialogue: 1,0:12:42.51,0:12:45.47,Default,,0,0,0,,What can we do other\Nthan stay in?
+Dialogue: 1,0:12:45.47,0:12:47.52,Default,,0,0,0,,Oh, yeah!
+Dialogue: 1,0:12:47.52,0:12:49.06,Default,,0,0,0,,We can play this!
+Dialogue: 1,0:12:49.06,0:12:49.94,Default,,0,0,0,,Genius!
+Dialogue: 1,0:12:49.94,0:12:50.90,Default,,0,0,0,,Great idea!
+Dialogue: 1,0:12:50.90,0:12:53.40,Default,,0,0,0,,[TAKASHI]\NWhat's going on?
+Dialogue: 1,0:12:53.40,0:12:54.78,Default,,0,0,0,,[MIDORI]\NUh, hello.
+Dialogue: 1,0:12:54.78,0:12:56.23,Default,,0,0,0,,Oh hey, what's up?
+Dialogue: 1,0:12:56.23,0:12:59.03,Default,,0,0,0,,[MIKI] This is a tabletop\Ngame called GOITA.
+Dialogue: 1,0:12:59.03,0:13:01.78,Default,,0,0,0,,You're welcome to\Nplay if you want to!
+Dialogue: 1,0:13:01.78,0:13:02.66,Default,,0,0,0,,Really?
+Dialogue: 1,0:13:02.66,0:13:04.08,Default,,0,0,0,,Come on, Takashi.
+Dialogue: 1,0:13:04.08,0:13:07.00,Default,,0,0,0,,Please don't be a bother to\Nthese nice young ladies.
+Dialogue: 1,0:13:07.00,0:13:08.37,Default,,0,0,0,,Let's go back to the room.
+Dialogue: 1,0:13:08.37,0:13:11.50,Default,,0,0,0,,Daddy! I wanna play the game!
+Dialogue: 1,0:13:11.50,0:13:13.00,Default,,0,0,0,,It's okay buddy.
+Dialogue: 1,0:13:13.00,0:13:15.88,Default,,0,0,0,,Pardon me, but the game\Nwe we're wanting to play
+Dialogue: 1,0:13:15.88,0:13:17.71,Default,,0,0,0,,actually requires four players.
+Dialogue: 1,0:13:17.71,0:13:18.55,Default,,0,0,0,,[AYA]\NThat's right!
+Dialogue: 1,0:13:18.55,0:13:20.88,Default,,0,0,0,,Your son won't be a\Nbother--he'll be our fourth!
+Dialogue: 1,0:13:20.88,0:13:23.89,Default,,0,0,0,,Y'see? There's no game\Nif there's no me!
+Dialogue: 1,0:13:23.89,0:13:25.47,Default,,0,0,0,,A-Are you sure about that?
+Dialogue: 1,0:13:25.47,0:13:27.85,Default,,0,0,0,,You bet! We were\Nrained-out, too.
+Dialogue: 1,0:13:27.85,0:13:30.39,Default,,0,0,0,,Might as well make the most\Nof it with a fun game!
+Dialogue: 1,0:13:30.39,0:13:32.06,Default,,0,0,0,,Are you ready to play?
+Dialogue: 1,0:13:32.06,0:13:33.36,Default,,0,0,0,,[TAKASHI]\NMm-hm!
+Dialogue: 1,0:13:33.36,0:13:37.36,Default,,0,0,0,,Well, if you're sure it's okay.
+Dialogue: 1,0:13:37.36,0:13:40.57,Default,,0,0,0,,First, you have to know\Nthe rules before we begin.
+Dialogue: 1,0:13:40.57,0:13:42.41,Default,,0,0,0,,For GOITA, you must\Nhave two teams
+Dialogue: 1,0:13:42.41,0:13:44.32,Default,,0,0,0,,made up of two players each.
+Dialogue: 1,0:13:44.32,0:13:46.54,Default,,0,0,0,,There are 32 pieces total.
+Dialogue: 1,0:13:46.54,0:13:49.25,Default,,0,0,0,,Two Kings, Rooks,\Nand Bishop pieces.
+Dialogue: 1,0:13:49.25,0:13:53.33,Default,,0,0,0,,Four Golds, Silvers, Lances,\Nand Knight pieces.
+Dialogue: 1,0:13:53.33,0:13:56.29,Default,,0,0,0,,And ten pawns gives us 32.
+Dialogue: 1,0:13:56.29,0:13:57.67,Default,,0,0,0,,[TAKASHI]\NCool!
+Dialogue: 1,0:13:57.67,0:14:00.01,Default,,0,0,0,,[MIDORI] All of the pieces\Nare turned facedown,
+Dialogue: 1,0:14:00.01,0:14:02.88,Default,,0,0,0,,and each of the four players\Nis dealt eight of them.
+Dialogue: 1,0:14:02.88,0:14:04.43,Default,,0,0,0,,Let's break it down.
+Dialogue: 1,0:14:04.43,0:14:05.68,Default,,0,0,0,,The dealer starts it of
+Dialogue: 1,0:14:05.68,0:14:08.27,Default,,0,0,0,,by playing one of their\Npieces facedown.
+Dialogue: 1,0:14:08.27,0:14:11.48,Default,,0,0,0,,This is followed by a second\Npiece they play face-up.
+Dialogue: 1,0:14:11.48,0:14:13.69,Default,,0,0,0,,The second piece\Nis the "Attack."
+Dialogue: 1,0:14:13.69,0:14:17.19,Default,,0,0,0,,If the next player has the same\Npiece as the dealer's attack,
+Dialogue: 1,0:14:17.19,0:14:18.94,Default,,0,0,0,,they can put it into play.
+Dialogue: 1,0:14:18.94,0:14:21.53,Default,,0,0,0,,This is what's\Nknown as a "Match."
+Dialogue: 1,0:14:21.53,0:14:24.57,Default,,0,0,0,,If you match successfully,\Nyou then become the dealer
+Dialogue: 1,0:14:24.57,0:14:27.58,Default,,0,0,0,,and initiate another attack.
+Dialogue: 1,0:14:27.58,0:14:30.37,Default,,0,0,0,,This process is repeated\Nuntil one of the four players
+Dialogue: 1,0:14:30.37,0:14:33.37,Default,,0,0,0,,has put all eight pieces\Nof their hand into play.
+Dialogue: 1,0:14:33.37,0:14:36.21,Default,,0,0,0,,The team with that\Nplayer wins the round.
+Dialogue: 1,0:14:36.21,0:14:39.38,Default,,0,0,0,,The winning team scores the\Nvalue of the last card played.
+Dialogue: 1,0:14:39.38,0:14:42.22,Default,,0,0,0,,You play several rounds and\Nkeep cumulative scores,
+Dialogue: 1,0:14:42.22,0:14:46.01,Default,,0,0,0,,and the first team to rack up\N150 points wins it all!
+Dialogue: 1,0:14:46.01,0:14:47.89,Default,,0,0,0,,In addition, if the\Nlast move you make
+Dialogue: 1,0:14:47.89,0:14:51.10,Default,,0,0,0,,has two of the same tiles,\Nyou receive double the points.
+Dialogue: 1,0:14:51.10,0:14:53.31,Default,,0,0,0,,Double points? Right on!
+Dialogue: 1,0:14:53.31,0:14:55.90,Default,,0,0,0,,There are a few other\Nrules we should go over.
+Dialogue: 1,0:14:55.90,0:14:57.69,Default,,0,0,0,,The King pieces are special.
+Dialogue: 1,0:14:57.69,0:14:59.65,Default,,0,0,0,,They can match with\Nthe Rook, Bishop,
+Dialogue: 1,0:14:59.65,0:15:01.82,Default,,0,0,0,,Gold, Silver,\Nand Knight pieces.
+Dialogue: 1,0:15:01.82,0:15:04.53,Default,,0,0,0,,Basically, the Lances and Pawns\Nare the only exception
+Dialogue: 1,0:15:04.53,0:15:06.20,Default,,0,0,0,,when it comes to\Nmatching with Kings.
+Dialogue: 1,0:15:06.20,0:15:08.33,Default,,0,0,0,,However, you can't attack\Nwith King pieces
+Dialogue: 1,0:15:08.33,0:15:11.12,Default,,0,0,0,,until someone first plays\Na King as a match.
+Dialogue: 1,0:15:11.12,0:15:12.25,Default,,0,0,0,,I gotcha!
+Dialogue: 1,0:15:12.25,0:15:14.41,Default,,0,0,0,,That covers just\Nabout everything.
+Dialogue: 1,0:15:14.41,0:15:15.71,Default,,0,0,0,,You have any questions?
+Dialogue: 1,0:15:15.71,0:15:17.29,Default,,0,0,0,,Sure don't! Let's play!
+Dialogue: 1,0:15:17.29,0:15:18.92,Default,,0,0,0,,Right! Let's pair off!
+Dialogue: 1,0:15:18.92,0:15:20.34,Default,,0,0,0,,Since it's his first time,
+Dialogue: 1,0:15:20.34,0:15:22.26,Default,,0,0,0,,Takashi should team\Nup with Midori.
+Dialogue: 1,0:15:22.26,0:15:25.18,Default,,0,0,0,,You'll like her! She's a real\Nwhiz when it comes to games!
+Dialogue: 1,0:15:25.18,0:15:26.89,Default,,0,0,0,,Let's do this. Are you ready?
+Dialogue: 1,0:15:26.89,0:15:28.22,Default,,0,0,0,,[TAKASHI]\NMm-hm!
+Dialogue: 1,0:15:28.22,0:15:30.22,Default,,0,0,0,,[MIDORI] Why don't you\Ngo first, teammate?
+Dialogue: 1,0:15:30.22,0:15:31.43,Default,,0,0,0,,[TAKASHI]\NOkie-doke!
+Dialogue: 1,0:15:31.43,0:15:37.02,Default,,0,0,0,,I will... play my first\Npiece facedown. And...
+Dialogue: 1,0:15:37.02,0:15:40.23,Default,,0,0,0,,I'll attack with\Na nice Gold piece!
+Dialogue: 1,0:15:40.23,0:15:43.57,Default,,0,0,0,,[AYA] I match your Gold\Nand attack with a Silver.
+Dialogue: 1,0:15:43.57,0:15:45.78,Default,,0,0,0,,[MIDORI] I match your Silver\Nand play a Knight.
+Dialogue: 1,0:15:45.78,0:15:49.41,Default,,0,0,0,,Matching your Knight.\NAttacking with Rook.
+Dialogue: 1,0:15:57.29,0:15:59.17,Default,,0,0,0,,[MIDORI]\NI'll have two Pawns left over,
+Dialogue: 1,0:15:59.17,0:16:01.13,Default,,0,0,0,,but this is the game-changer!
+Dialogue: 1,0:16:01.13,0:16:05.01,Default,,0,0,0,,I match your Gold,\Nand Attack with a Bishop!
+Dialogue: 1,0:16:05.01,0:16:06.01,Default,,0,0,0,,I pass.
+Dialogue: 1,0:16:06.01,0:16:07.26,Default,,0,0,0,,[TAKASHI]\NYeah!
+Dialogue: 1,0:16:07.26,0:16:08.09,Default,,0,0,0,,[MIDORI]\NEh?
+Dialogue: 1,0:16:08.09,0:16:10.80,Default,,0,0,0,,[TAKASHI] Match the Bishop\Nand attack with Silver!
+Dialogue: 1,0:16:10.80,0:16:12.06,Default,,0,0,0,,Uh...
+Dialogue: 1,0:16:12.06,0:16:16.23,Default,,0,0,0,,Awesome! Match your\NSilver, and that's the round!
+Dialogue: 1,0:16:16.23,0:16:18.19,Default,,0,0,0,,Ten points!
+Dialogue: 1,0:16:18.19,0:16:21.31,Default,,0,0,0,,Man. What a total bummer.
+Dialogue: 1,0:16:21.31,0:16:23.57,Default,,0,0,0,,I would've passed if you'd\Nlet the Bishop through.
+Dialogue: 1,0:16:23.57,0:16:25.36,Default,,0,0,0,,Huh? You would've?
+Dialogue: 1,0:16:25.36,0:16:28.82,Default,,0,0,0,,Takashi, I wasn't expecting you\Nto counter the play I made.
+Dialogue: 1,0:16:28.82,0:16:30.20,Default,,0,0,0,,What? Why not?
+Dialogue: 1,0:16:30.20,0:16:32.24,Default,,0,0,0,,Me winning is the same\Nas you winning.
+Dialogue: 1,0:16:32.24,0:16:34.66,Default,,0,0,0,,So there's no need to\Ninterfere with what I do.
+Dialogue: 1,0:16:34.66,0:16:36.71,Default,,0,0,0,,A basic GOITA strategy is to let
+Dialogue: 1,0:16:36.71,0:16:38.71,Default,,0,0,0,,your partner's attacks\Ngo unmatched.
+Dialogue: 1,0:16:38.71,0:16:40.25,Default,,0,0,0,,[TAKASHI]\NOh, I see!
+Dialogue: 1,0:16:40.25,0:16:42.59,Default,,0,0,0,,I don't wanna match\Nmy teammate's attack.
+Dialogue: 1,0:16:42.59,0:16:45.05,Default,,0,0,0,,Okay! I got it now!
+Dialogue: 1,0:16:49.30,0:16:51.51,Default,,0,0,0,,[AYA]\NKing matches, Rook attacks!
+Dialogue: 1,0:16:51.51,0:16:54.51,Default,,0,0,0,,[MIDORI] She matched my Silver\Nwith a piece as rare as a King.
+Dialogue: 1,0:16:54.51,0:16:58.18,Default,,0,0,0,,Which means she probably doesn't\Nhave any Silvers in her hand.
+Dialogue: 1,0:16:58.18,0:17:01.10,Default,,0,0,0,,[MIDORI] King is matched,\NSilver is played.
+Dialogue: 1,0:17:01.10,0:17:02.73,Default,,0,0,0,,I have to pass.
+Dialogue: 1,0:17:02.73,0:17:04.69,Default,,0,0,0,,[MIDORI]\NMiki doesn't have one either.
+Dialogue: 1,0:17:04.69,0:17:08.95,Default,,0,0,0,,So Takashi must have\Nthe only Silvers left!
+Dialogue: 1,0:17:08.95,0:17:11.61,Default,,0,0,0,,[TAKASHI]\NHm... I'm gonna pass!
+Dialogue: 1,0:17:11.61,0:17:13.41,Default,,0,0,0,,[MIDORI]\NWhat?
+Dialogue: 1,0:17:13.41,0:17:16.54,Default,,0,0,0,,[MIKI] I play another facedown\Npiece, finishing with a Rook!
+Dialogue: 1,0:17:16.54,0:17:18.00,Default,,0,0,0,,That's 40 points!
+Dialogue: 1,0:17:18.00,0:17:19.58,Default,,0,0,0,,Which makes 150!
+Dialogue: 1,0:17:19.58,0:17:22.13,Default,,0,0,0,,Miki and I win the entire\Nkit and caboodle!
+Dialogue: 1,0:17:22.13,0:17:25.59,Default,,0,0,0,,Aw! Losing's no fun.
+Dialogue: 1,0:17:25.59,0:17:27.88,Default,,0,0,0,,Takashi. That one round
+Dialogue: 1,0:17:27.88,0:17:29.72,Default,,0,0,0,,you had two Silvers\Nin your hand.
+Dialogue: 1,0:17:29.72,0:17:31.34,Default,,0,0,0,,You should've matched\Nthem with mine.
+Dialogue: 1,0:17:31.34,0:17:33.72,Default,,0,0,0,,That would've clinched\Na victory for our team!
+Dialogue: 1,0:17:33.72,0:17:35.31,Default,,0,0,0,,What? No way!
+Dialogue: 1,0:17:35.31,0:17:37.60,Default,,0,0,0,,Earlier you said\Nthe exact opposite!
+Dialogue: 1,0:17:37.60,0:17:38.85,Default,,0,0,0,,[MIKI gasps]
+Dialogue: 1,0:17:38.85,0:17:41.02,Default,,0,0,0,,[MIDORI] Earlier I told\Nyou the basic strategy,
+Dialogue: 1,0:17:41.02,0:17:42.15,Default,,0,0,0,,but this was different.
+Dialogue: 1,0:17:42.15,0:17:44.90,Default,,0,0,0,,You learn that difference by\Npaying attention to the pieces.
+Dialogue: 1,0:17:44.90,0:17:46.15,Default,,0,0,0,,[TAKASHI]\NHuh?
+Dialogue: 1,0:17:47.32,0:17:49.65,Default,,0,0,0,,[MIKI]\NI remember now.
+Dialogue: 1,0:17:49.65,0:17:52.28,Default,,0,0,0,,[BOY] Why didn't you think to\Nmatch my Gold piece, Miki?
+Dialogue: 1,0:17:52.28,0:17:54.03,Default,,0,0,0,,Your two Golds were\Nall our team needed
+Dialogue: 1,0:17:54.03,0:17:56.08,Default,,0,0,0,,to win this round,\Nbut you blew it!
+Dialogue: 1,0:17:56.08,0:17:57.49,Default,,0,0,0,,[MIKI]\NUm. I thought that matching
+Dialogue: 1,0:17:57.49,0:17:59.25,Default,,0,0,0,,my teammate's attack was bad.
+Dialogue: 1,0:17:59.25,0:18:03.67,Default,,0,0,0,,Not in this situation!\NWhy don't you understand?
+Dialogue: 1,0:18:03.67,0:18:06.13,Default,,0,0,0,,I'm sorry. This game\Nis really hard.
+Dialogue: 1,0:18:06.13,0:18:09.71,Default,,0,0,0,,So, I don't think\NI can play anymore!
+Dialogue: 1,0:18:09.71,0:18:12.30,Default,,0,0,0,,[MIYABI]\NMiki! Please come back!
+Dialogue: 1,0:18:13.43,0:18:15.18,Default,,0,0,0,,[MIKI]\NTakashi is like me.
+Dialogue: 1,0:18:15.18,0:18:18.10,Default,,0,0,0,,He's going through\Nthe same thing I did.
+Dialogue: 1,0:18:18.10,0:18:19.77,Default,,0,0,0,,Sometimes you match,
+Dialogue: 1,0:18:19.77,0:18:21.68,Default,,0,0,0,,but then there are\Ntimes that you don't.
+Dialogue: 1,0:18:21.68,0:18:23.48,Default,,0,0,0,,What's the difference?
+Dialogue: 1,0:18:23.48,0:18:25.44,Default,,0,0,0,,[MIKI]\NHey, Takashi.
+Dialogue: 1,0:18:25.44,0:18:27.73,Default,,0,0,0,,Would you like to play\Non a team with me?
+Dialogue: 1,0:18:27.73,0:18:30.24,Default,,0,0,0,,It might be fun to\Nswitch up partners.
+Dialogue: 1,0:18:34.41,0:18:35.82,Default,,0,0,0,,[AYA]\NUh?
+Dialogue: 1,0:18:39.33,0:18:42.04,Default,,0,0,0,,[AYA] Matching your Lance and\Nattacking with a Silver!
+Dialogue: 1,0:18:42.04,0:18:44.96,Default,,0,0,0,,[MIKI] Your Silver is matched\Nand my Knight is attacking.
+Dialogue: 1,0:18:44.96,0:18:45.71,Default,,0,0,0,,[MIDORI]\NPass.
+Dialogue: 1,0:18:45.71,0:18:47.71,Default,,0,0,0,,[TAKASHI]\NI, uh, pass, too!
+Dialogue: 1,0:18:47.71,0:18:52.80,Default,,0,0,0,,Hm! Aw, fine then!\NI play my King and my Rook.
+Dialogue: 1,0:18:52.80,0:18:55.51,Default,,0,0,0,,[MIKI] It's pretty obvious Aya\Ndoesn't have a Knight.
+Dialogue: 1,0:18:55.51,0:18:57.85,Default,,0,0,0,,But what about Midori?
+Dialogue: 1,0:19:00.89,0:19:03.39,Default,,0,0,0,,[MIKI]\NIt's a risk I have to take!
+Dialogue: 1,0:19:03.39,0:19:06.52,Default,,0,0,0,,[MIKI] I match with my King\Nand attack with a Knight!
+Dialogue: 1,0:19:08.19,0:19:09.82,Default,,0,0,0,,I'm passing.
+Dialogue: 1,0:19:09.82,0:19:13.11,Default,,0,0,0,,[MIKI] As I thought. Midori\Ndoesn't have a Knight either.
+Dialogue: 1,0:19:13.11,0:19:16.49,Default,,0,0,0,,Which would mean the\Nlast two Knight pieces
+Dialogue: 1,0:19:16.49,0:19:18.62,Default,,0,0,0,,are in Takashi's hand.
+Dialogue: 1,0:19:18.62,0:19:21.08,Default,,0,0,0,,[TAKASHI] Both of the Kings\Nare already in play.
+Dialogue: 1,0:19:21.08,0:19:25.42,Default,,0,0,0,,And Miki attacked with two\NKnight pieces back-to-back.
+Dialogue: 1,0:19:25.42,0:19:29.50,Default,,0,0,0,,There's only four Knights total,\Nand I have the other two!
+Dialogue: 1,0:19:34.34,0:19:36.59,Default,,0,0,0,,[TAKASHI]\NDid she set me up?
+Dialogue: 1,0:19:36.59,0:19:37.93,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:19:39.80,0:19:43.93,Default,,0,0,0,,[TAKASHI] I match my teammate's\NKnight, and attack with my own!
+Dialogue: 1,0:19:45.52,0:19:48.86,Default,,0,0,0,,[TAKASHI] This was the best\Nmove. Right, partner?
+Dialogue: 1,0:19:53.65,0:19:54.90,Default,,0,0,0,,[MIKI]\NHe got it!
+Dialogue: 1,0:19:54.90,0:19:58.32,Default,,0,0,0,,He figured out what I was trying\Nto tell him all on his own!
+Dialogue: 1,0:19:58.32,0:20:00.20,Default,,0,0,0,,[MIDORI]\NWell played, Takashi.
+Dialogue: 1,0:20:00.20,0:20:01.45,Default,,0,0,0,,I pass!
+Dialogue: 1,0:20:01.45,0:20:02.20,Default,,0,0,0,,Same!
+Dialogue: 1,0:20:02.20,0:20:03.04,Default,,0,0,0,,Me, too.
+Dialogue: 1,0:20:03.04,0:20:04.70,Default,,0,0,0,,Booyah!
+Dialogue: 1,0:20:04.70,0:20:06.04,Default,,0,0,0,,Now... Let's see...
+Dialogue: 1,0:20:06.04,0:20:10.84,Default,,0,0,0,,I'll play this piece facedown\Nand end it with a Lance!
+Dialogue: 1,0:20:10.84,0:20:12.55,Default,,0,0,0,,And victory is ours!
+Dialogue: 1,0:20:12.55,0:20:14.88,Default,,0,0,0,,Aw. My winning streak is over.
+Dialogue: 1,0:20:14.88,0:20:16.63,Default,,0,0,0,,But you made an\Nawesome final move!
+Dialogue: 1,0:20:16.63,0:20:19.14,Default,,0,0,0,,She's right. It really was.
+Dialogue: 1,0:20:19.14,0:20:21.55,Default,,0,0,0,,[TAKASHI] And I couldn't\Nhave done it without you!
+Dialogue: 1,0:20:22.26,0:20:27.27,Default,,0,0,0,,[ALL laughing]
+Dialogue: 1,0:20:29.98,0:20:31.98,Default,,0,0,0,,Thanks. That was a lot of fun!
+Dialogue: 1,0:20:31.98,0:20:33.27,Default,,0,0,0,,Now that I got the hang of it,
+Dialogue: 1,0:20:33.27,0:20:35.65,Default,,0,0,0,,I wanna take you guys\Non in a rematch!
+Dialogue: 1,0:20:35.65,0:20:38.32,Default,,0,0,0,,Thank you so much. My wife\Nand I are truly grateful.
+Dialogue: 1,0:20:38.32,0:20:40.20,Default,,0,0,0,,You turned what could've\Nbeen a disappointing day
+Dialogue: 1,0:20:40.20,0:20:41.62,Default,,0,0,0,,into a precious memory.
+Dialogue: 1,0:20:41.62,0:20:43.16,Default,,0,0,0,,No trouble at all.
+Dialogue: 1,0:20:43.16,0:20:44.08,Default,,0,0,0,,[MIKI, AYA]\NRight!
+Dialogue: 1,0:20:44.08,0:20:45.83,Default,,0,0,0,,What else have you\Ngot planned today?
+Dialogue: 1,0:20:45.83,0:20:47.04,Default,,0,0,0,,[GIRLS]\NUh.
+Dialogue: 1,0:20:47.04,0:20:50.17,Default,,0,0,0,,[MIDORI] Well, we're kind\Nof playing it by ear.
+Dialogue: 1,0:20:50.17,0:20:50.92,Default,,0,0,0,,I know!
+Dialogue: 1,0:20:50.92,0:20:52.13,Default,,0,0,0,,[OTHERS]\NHuh?
+Dialogue: 1,0:20:52.13,0:20:54.09,Default,,0,0,0,,Come hang out with\Nus at the beach!
+Dialogue: 1,0:20:54.09,0:20:56.46,Default,,0,0,0,,[TAKASHI'S FATHER] Uh, the rain\Nruled that out for us, kiddo.
+Dialogue: 1,0:20:56.46,0:20:58.42,Default,,0,0,0,,But it stopped!
+Dialogue: 1,0:20:58.42,0:20:59.68,Default,,0,0,0,,Huh?
+Dialogue: 1,0:21:01.80,0:21:03.43,Default,,0,0,0,,[ALL gasp]
+Dialogue: 1,0:21:05.72,0:21:06.72,Default,,0,0,0,,[MIKI, AYA, MIDORI]\NWow!
+Dialogue: 1,0:21:06.72,0:21:09.10,Default,,0,0,0,,[AYA]\NIt's beach time!
+Dialogue: 1,0:21:09.10,0:21:11.02,Default,,0,0,0,,[MIYABI] I guess it was\Na passing shower.
+Dialogue: 1,0:21:11.02,0:21:13.61,Default,,0,0,0,,Skies should be clear for\Nthe rest of the afternoon!
+Dialogue: 1,0:21:13.61,0:21:16.15,Default,,0,0,0,,Yes! Beach!
+Dialogue: 1,0:21:16.15,0:21:18.61,Default,,0,0,0,,Hey! Let's go for a swim!
+Dialogue: 1,0:21:18.61,0:21:20.45,Default,,0,0,0,,[TAKASHI, AYA laughing]
+Dialogue: 1,0:21:20.45,0:21:22.53,Default,,0,0,0,,Stop and think for\Na second, Aya!
+Dialogue: 1,0:21:22.53,0:21:24.03,Default,,0,0,0,,You still don't have sunscreen!
+Dialogue: 1,0:21:24.03,0:21:26.58,Default,,0,0,0,,I said stuff like that\Ncan wait till later!
+Dialogue: 1,0:21:26.58,0:21:28.04,Default,,0,0,0,,No, it can't!
+Dialogue: 1,0:21:28.04,0:21:29.46,Default,,0,0,0,,[MIKI giggles]
+Dialogue: 1,0:21:31.96,0:21:34.50,Default,,0,0,0,,[MIYABI]\NMiki really has come a long way.
+Dialogue: 1,0:21:34.50,0:21:37.92,Default,,0,0,0,,And I suspect those\Ntwo played a part.
+Dialogue: 1,0:21:39.55,0:21:41.84,Default,,0,0,0,,[MIKI]\NHey, Aunt Miyabi!
+Dialogue: 1,0:21:41.84,0:21:44.55,Default,,0,0,0,,It's perfect out here now!
+Dialogue: 1,0:21:44.55,0:21:46.97,Default,,0,0,0,,[MIYABI]\NTomoe, it seems your daughter
+Dialogue: 1,0:21:46.97,0:21:50.27,Default,,0,0,0,,is doing just fine these days.
+Dialogue: 1,0:21:50.27,0:21:52.81,Default,,0,0,0,,[TOMOE]\NA message? What's this!
+Dialogue: 1,0:23:29.99,0:23:32.66,Default,,0,0,0,,[MIDORI] What? You wanna\Nplay the game I made?
+Dialogue: 1,0:23:32.66,0:23:35.71,Default,,0,0,0,,No way! It's not even done yet!
+Dialogue: 1,0:23:35.71,0:23:38.96,Default,,0,0,0,,Wait. What do you mean I'll\Nnever finish at this rate?
+
+ 
